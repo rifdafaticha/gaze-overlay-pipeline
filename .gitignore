@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.Python
+venv/
+.venv/
+env/
+
+# Recordings and participant data must never be committed.
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.csv
+*.xlsx
+*.xls
+
+# Pipeline outputs
+results/
+annot/
+validation/
+check_*/
+*.png
+*.jpg
+*.jpeg
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
