@@ -146,11 +146,10 @@ may be directed to the corresponding author.
 
 ## Citation
 
-```
-[Author list]. Gaze Metrics Identify the Task Condition, Not the User:
-Reliability and Cross-Validated Classification Evidence from Screen-Recorded
-Eye Tracking. International Journal of Computing and Digital Systems, [year].
-```
+Aziza, R. F. A., Frobenius, A. C., & Huda, A. A. (2026). Gaze Metrics Identify
+the Task Condition, Not the User: Reliability and Cross-Validated Classification
+Evidence from Screen-Recorded Eye Tracking. International Journal of Computing
+and Digital Systems.
 
 ## License
 
